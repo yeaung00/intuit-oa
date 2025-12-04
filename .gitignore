@@ -1,0 +1,12 @@
+# Compiled Python Files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# OS/IDE generated files
+.DS_Store
+
+# Data file (if it's large and you only want to track the code)
+# If you need to track the CSV data, comment out the line below.
+# intuit/assignment-2/data/sales.csv
